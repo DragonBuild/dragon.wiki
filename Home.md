@@ -1,1 +1,3 @@
-Welcome to the DragonBuild wiki!
+Documentation has been moved to:
+
+https://dragon.rtfd.io/
